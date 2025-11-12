@@ -1,0 +1,42 @@
+# Archivos Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de prueba
+*.csv
+*.json
+test_*.py
+test_*.txt
+*_output.txt
+resultado_*.csv
+resultado_*.json
+
+# Imágenes de prueba
+*.png
+*.jpg
+*.jpeg
+prueba_imagenes/
+
+# Logs
+*.log

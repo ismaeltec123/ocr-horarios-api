@@ -1,0 +1,17 @@
+# Render.com Deployment Configuration
+version: 1
+
+services:
+  # Web Service (API)
+  - type: web
+    name: ocr-horarios-api
+    env: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: PYTHON_VERSION
+        value: 3.9
+    healthCheckPath: /health
+    autoDeploy: true
